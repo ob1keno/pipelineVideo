@@ -1,0 +1,16 @@
+[
+  {
+    "handle": "OpenAI",
+    "text": "Introducing a new model that can work inside a browser. Rollout starts today.",
+    "url": "https://x.com/OpenAI/status/1234567890",
+    "primary_url": "https://openai.com/index/browser-agent/",
+    "date": "2026-11-04T18:00:00Z"
+  },
+  {
+    "handle": "simonw",
+    "text": "Tried it for an hour. Works for simple flows, falls over on anything with a login.",
+    "url": "https://x.com/simonw/status/1234567891",
+    "primary_url": "https://simonwillison.net/2026/Nov/4/browser-agents/",
+    "date": "2026-11-04T19:30:00Z"
+  }
+]

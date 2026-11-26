@@ -1,0 +1,42 @@
+{
+  "_comment": "RSS/Atom-источники. active=false -> проверено, не работает (причина в note). needs_proxy=true -> открывается только через прокси/VPS, без прокси пропускается. Проверено 2026-11-05: из сети РФ напрямую и через US-прокси.",
+  "feeds": [
+    { "label": "OpenAI Blog",        "url": "https://openai.com/news/rss.xml",                             "category": "lab",          "limit": 15, "active": true },
+    { "label": "Google DeepMind",    "url": "https://deepmind.google/blog/rss.xml",                       "category": "lab",          "limit": 15, "active": true },
+    { "label": "Google AI Blog",     "url": "https://blog.google/technology/ai/rss/",                     "category": "lab",          "limit": 15, "active": true },
+    { "label": "Hugging Face Blog",  "url": "https://huggingface.co/blog/feed.xml",                       "category": "lab",          "limit": 15, "active": true },
+    { "label": "Microsoft Research", "url": "https://www.microsoft.com/en-us/research/feed/",             "category": "lab",          "limit": 12, "active": true },
+    { "label": "NVIDIA Blog",        "url": "https://blogs.nvidia.com/feed/",                             "category": "lab",          "limit": 12, "active": true },
+
+    { "label": "Meta Newsroom",      "url": "https://about.fb.com/news/feed/",                            "category": "lab",          "limit": 12, "active": true, "needs_proxy": true,
+      "note": "ai.meta.com отдаёт 400, работает только newsroom. Проверено через прокси" },
+    { "label": "Anthropic News",     "url": "https://www.anthropic.com/news",                             "category": "lab",          "limit": 10, "active": false,
+      "note": "RSS у Anthropic нет вообще (все варианты 404). Нужен HTML-скрапинг страницы /news" },
+    { "label": "Mistral News",       "url": "https://mistral.ai/news/rss.xml",                            "category": "lab",          "limit": 10, "active": false,
+      "note": "RSS отсутствует (404). Есть только HTML-страница" },
+
+    { "label": "arXiv cs.AI",        "url": "https://export.arxiv.org/api/query?search_query=cat:cs.AI&sortBy=submittedDate&sortOrder=descending&max_results=20",  "category": "arxiv", "limit": 10, "active": true },
+    { "label": "arXiv cs.CL",        "url": "https://export.arxiv.org/api/query?search_query=cat:cs.CL&sortBy=submittedDate&sortOrder=descending&max_results=20",  "category": "arxiv", "limit": 10, "active": true },
+
+    { "label": "Hacker News",        "url": "https://news.ycombinator.com/rss",                           "category": "community",    "limit": 25, "active": true },
+    { "label": "r/LocalLLaMA",       "url": "https://www.reddit.com/r/LocalLLaMA/.rss",                   "category": "community",    "limit": 15, "active": true },
+    { "label": "r/artificial",       "url": "https://www.reddit.com/r/artificial/.rss",                   "category": "community",    "limit": 10, "active": true },
+
+    { "label": "TechCrunch AI",      "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "category": "news",      "limit": 15, "active": true },
+    { "label": "The Verge AI",       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "category": "news", "limit": 12, "active": true },
+    { "label": "MIT Tech Review AI", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed", "category": "news", "limit": 10, "active": true },
+    { "label": "Wired AI",           "url": "https://www.wired.com/feed/tag/ai/latest/rss",               "category": "news",         "limit": 10, "active": true },
+
+    { "label": "VentureBeat AI",     "url": "https://venturebeat.com/category/ai/feed/",                  "category": "news",         "limit": 12, "active": true, "needs_proxy": true,
+      "note": "напрямую из РФ обрыв соединения, через прокси 200" },
+    { "label": "Ars Technica",       "url": "https://arstechnica.com/feed/",                              "category": "news",         "limit": 12, "active": true, "needs_proxy": true,
+      "note": "напрямую из РФ обрыв соединения, через прокси 200" },
+
+    { "label": "The Batch",          "url": "https://www.deeplearning.ai/the-batch/feed/",                "category": "newsletter",   "limit": 10, "active": false,
+      "note": "404 и напрямую, и через прокси — фид переехал" },
+
+    { "label": "Simon Willison",     "url": "https://simonwillison.net/atom/everything/",                 "category": "practitioner", "limit": 15, "active": true },
+    { "label": "Ethan Mollick",      "url": "https://www.oneusefulthing.org/feed",                        "category": "practitioner", "limit": 10, "active": true },
+    { "label": "Import AI",          "url": "https://importai.substack.com/feed",                          "category": "newsletter",   "limit": 5,  "active": true }
+  ]
+}

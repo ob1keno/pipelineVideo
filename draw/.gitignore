@@ -1,0 +1,25 @@
+﻿# зависимости
+node_modules/
+package-lock.json.bak
+
+# секреты
+.env
+.env.local
+.env.*
+!.env.example
+# результаты рендера
+out/
+work/
+*.mp4
+*.wav
+*.png
+!assets/**/*.png
+
+# модели (639 МБ, качаются отдельно)
+models/
+
+# служебное
+.DS_Store
+Thumbs.db
+*.log
+

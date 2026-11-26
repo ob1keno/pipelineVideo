@@ -1,0 +1,12 @@
+{
+  "name": "ai-reels",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Instagram reels pipeline: code-drawn frames -> ffmpeg",
+  "dependencies": {
+    "@napi-rs/canvas": "^1.0.10",
+    "sherpa-onnx-node": "^1.13.8",
+    "undici": "^7.30.0"
+  }
+}

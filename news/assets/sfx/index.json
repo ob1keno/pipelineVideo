@@ -1,0 +1,67 @@
+[
+  {
+    "name": "pop",
+    "dur": 0.09,
+    "file": "assets\\sfx\\pop.wav"
+  },
+  {
+    "name": "click",
+    "dur": 0.04,
+    "file": "assets\\sfx\\click.wav"
+  },
+  {
+    "name": "select",
+    "dur": 0.14,
+    "file": "assets\\sfx\\select.wav"
+  },
+  {
+    "name": "hit",
+    "dur": 0.26,
+    "file": "assets\\sfx\\hit.wav"
+  },
+  {
+    "name": "hitSoft",
+    "dur": 0.16,
+    "file": "assets\\sfx\\hitSoft.wav"
+  },
+  {
+    "name": "error",
+    "dur": 0.26,
+    "file": "assets\\sfx\\error.wav"
+  },
+  {
+    "name": "success",
+    "dur": 0.42,
+    "file": "assets\\sfx\\success.wav"
+  },
+  {
+    "name": "coin",
+    "dur": 0.24,
+    "file": "assets\\sfx\\coin.wav"
+  },
+  {
+    "name": "blip",
+    "dur": 0.03,
+    "file": "assets\\sfx\\blip.wav"
+  },
+  {
+    "name": "whoosh",
+    "dur": 0.32,
+    "file": "assets\\sfx\\whoosh.wav"
+  },
+  {
+    "name": "tick",
+    "dur": 0.03,
+    "file": "assets\\sfx\\tick.wav"
+  },
+  {
+    "name": "glitch",
+    "dur": 0.22,
+    "file": "assets\\sfx\\glitch.wav"
+  },
+  {
+    "name": "powerup",
+    "dur": 0.5,
+    "file": "assets\\sfx\\powerup.wav"
+  }
+]

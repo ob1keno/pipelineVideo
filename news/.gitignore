@@ -1,0 +1,21 @@
+# зависимости и кеши
+node_modules/
+.frames/
+out/
+work/
+models/
+__pycache__/
+*.pyc
+
+# ключи и личные данные
+.env
+.env.*
+!.env.example
+.proxy
+*.log
+
+# служебное
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,25 @@
+﻿# зависимости и кеши
+node_modules/
+.frames/
+__pycache__/
+*.pyc
+
+# результаты
+out/
+work/
+*.mp4
+*.wav
+models/
+
+# секреты
+.env
+.env.*
+!.env.example
+.proxy
+*.log
+
+# служебное
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

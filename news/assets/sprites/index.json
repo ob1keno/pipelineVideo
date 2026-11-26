@@ -1,0 +1,98 @@
+{
+  "scale": 16,
+  "cell": 12,
+  "sprites": [
+    {
+      "name": "icon-check",
+      "size": 192
+    },
+    {
+      "name": "icon-cross",
+      "size": 192
+    },
+    {
+      "name": "icon-question",
+      "size": 192
+    },
+    {
+      "name": "icon-arrow",
+      "size": 192
+    },
+    {
+      "name": "icon-fire",
+      "size": 192
+    },
+    {
+      "name": "icon-clock",
+      "size": 192
+    },
+    {
+      "name": "icon-money",
+      "size": 192
+    },
+    {
+      "name": "icon-mic",
+      "size": 192
+    },
+    {
+      "name": "icon-chip",
+      "size": 192
+    },
+    {
+      "name": "icon-folder",
+      "size": 192
+    },
+    {
+      "name": "icon-chart",
+      "size": 192
+    },
+    {
+      "name": "icon-shield",
+      "size": 192
+    },
+    {
+      "name": "icon-bulb",
+      "size": 192
+    },
+    {
+      "name": "icon-lock",
+      "size": 192
+    },
+    {
+      "name": "icon-key",
+      "size": 192
+    },
+    {
+      "name": "robot-idle",
+      "size": 192
+    },
+    {
+      "name": "robot-sad",
+      "size": 192
+    },
+    {
+      "name": "heart",
+      "size": 192
+    },
+    {
+      "name": "badge-myth",
+      "size": 192
+    },
+    {
+      "name": "badge-true",
+      "size": 192
+    },
+    {
+      "name": "arrow-right",
+      "size": 192
+    },
+    {
+      "name": "arrow-down",
+      "size": 192
+    },
+    {
+      "name": "star",
+      "size": 192
+    }
+  ]
+}

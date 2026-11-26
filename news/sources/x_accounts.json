@@ -1,0 +1,59 @@
+{
+  "_comment": "Курируемый список X-аккаунтов. Именно список, а не поиск: поиск даёт мусор и вирусные скриншоты, список даёт первоисточники. handle без @. priority 1 = читать всегда, 2 = только свежее, 3 = фон. verified=false -> проверить при первом прогоне (сборщик сам покажет, какие handle не отдали результаты).",
+  "accounts": [
+    { "handle": "OpenAI",         "label": "OpenAI",              "group": "lab",        "priority": 1, "verified": true },
+    { "handle": "AnthropicAI",    "label": "Anthropic",           "group": "lab",        "priority": 1, "verified": true },
+    { "handle": "GoogleDeepMind", "label": "Google DeepMind",     "group": "lab",        "priority": 1, "verified": true },
+    { "handle": "AIatMeta",       "label": "Meta AI",             "group": "lab",        "priority": 1, "verified": true },
+    { "handle": "MistralAI",      "label": "Mistral",             "group": "lab",        "priority": 1, "verified": true },
+    { "handle": "xai",            "label": "xAI",                 "group": "lab",        "priority": 1, "verified": true },
+    { "handle": "deepseek_ai",    "label": "DeepSeek",            "group": "lab",        "priority": 1, "verified": true },
+    { "handle": "Alibaba_Qwen",   "label": "Qwen",                "group": "lab",        "priority": 1, "verified": true },
+    { "handle": "huggingface",    "label": "Hugging Face",        "group": "lab",        "priority": 2, "verified": true },
+    { "handle": "cohere",         "label": "Cohere",              "group": "lab",        "priority": 3, "verified": true },
+    { "handle": "StabilityAI",    "label": "Stability AI",        "group": "lab",        "priority": 3, "verified": true },
+    { "handle": "runwayml",       "label": "Runway",              "group": "product",    "priority": 2, "verified": true },
+    { "handle": "elevenlabs",     "label": "ElevenLabs",          "group": "product",    "priority": 2, "verified": true },
+    { "handle": "suno_ai",        "label": "Suno",                "group": "product",    "priority": 3, "verified": true },
+    { "handle": "midjourney",     "label": "Midjourney",          "group": "product",    "priority": 3, "verified": true },
+    { "handle": "perplexity_ai",  "label": "Perplexity",          "group": "product",    "priority": 2, "verified": true },
+    { "handle": "cursor_ai",      "label": "Cursor",              "group": "product",    "priority": 2, "verified": true },
+    { "handle": "OpenAI_Devs",    "label": "OpenAI Devs",         "group": "product",    "priority": 3, "verified": true },
+    { "handle": "karpathy",       "label": "Andrej Karpathy",     "group": "person",     "priority": 1, "verified": true },
+    { "handle": "sama",           "label": "Sam Altman",          "group": "person",     "priority": 2, "verified": true },
+    { "handle": "demishassabis",  "label": "Demis Hassabis",      "group": "person",     "priority": 2, "verified": true },
+    { "handle": "ylecun",         "label": "Yann LeCun",          "group": "person",     "priority": 2, "verified": true },
+    { "handle": "drfeifei",       "label": "Fei-Fei Li",          "group": "person",     "priority": 2, "verified": true },
+    { "handle": "AndrewYNg",      "label": "Andrew Ng",           "group": "person",     "priority": 2, "verified": true },
+    { "handle": "JeffDean",       "label": "Jeff Dean",           "group": "person",     "priority": 3, "verified": true },
+    { "handle": "ilyasut",        "label": "Ilya Sutskever",      "group": "person",     "priority": 2, "verified": true },
+    { "handle": "gdb",            "label": "Greg Brockman",       "group": "person",     "priority": 3, "verified": true },
+    { "handle": "simonw",         "label": "Simon Willison",      "group": "person",     "priority": 1, "verified": true },
+    { "handle": "_akhaliq",       "label": "AK (HF papers)",      "group": "aggregator", "priority": 1, "verified": true },
+    { "handle": "arankomatsuzaki","label": "Aran Komatsuzaki",    "group": "aggregator", "priority": 2, "verified": true },
+    { "handle": "TheTuringPost",  "label": "The Turing Post",     "group": "aggregator", "priority": 2, "verified": true },
+    { "handle": "rowancheung",    "label": "Rowan Cheung",        "group": "aggregator", "priority": 3, "verified": true },
+    { "handle": "minchoi",        "label": "Min Choi",            "group": "aggregator", "priority": 3, "verified": true },
+    { "handle": "DeepLearningAI", "label": "DeepLearning.AI",     "group": "newsletter", "priority": 3, "verified": true },
+    { "handle": "emostaque",      "label": "Emad Mostaque",       "group": "person",     "priority": 3, "verified": true },
+    { "handle": "swyx",           "label": "swyx",                "group": "person",     "priority": 2, "verified": true },
+    { "handle": "natfriedman",    "label": "Nat Friedman",        "group": "person",     "priority": 3, "verified": true },
+    { "handle": "soumithchintala","label": "Soumith Chintala",    "group": "person",     "priority": 3, "verified": true },
+    { "handle": "hardmaru",       "label": "David Ha",            "group": "person",     "priority": 3, "verified": true },
+    { "handle": "osanseviero",    "label": "Omar Sanseviero",     "group": "person",     "priority": 3, "verified": true },
+    { "handle": "goodside",       "label": "Riley Goodside",      "group": "person",     "priority": 2, "verified": true }
+  ],
+  "lists": [
+    {
+      "_comment": "Списки X дают лучший сигнал, чем отдельные аккаунты. Впиши ID своих списков: открыть список в браузере -> в URL /i/lists/<ID>. id: null = не настроено.",
+      "id": null,
+      "label": "AI labs",
+      "priority": 1
+    },
+    {
+      "id": null,
+      "label": "AI builders / indie",
+      "priority": 2
+    }
+  ]
+}
